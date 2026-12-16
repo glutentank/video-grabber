@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "video-grabber@kevin.local": {
+      "updates": [
+        {
+          "version": "1.3.0",
+          "update_link": "https://github.com/glutentank/video-grabber/releases/download/v1.3.0/video-grabber-1.3.0-signiert.xpi",
+          "update_hash": "sha256:6b2ce523b12587c0da1d403e42f402d6277c96525bff278145fa9c804aedbd6b",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
